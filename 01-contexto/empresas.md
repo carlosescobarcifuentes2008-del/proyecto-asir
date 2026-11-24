@@ -57,33 +57,36 @@ Tipos de empresa que puedes usar: venta y distribución · soporte y mantenimien
 
 | Empresa | Actividad principal | Producto o servicio que ofrece | Tipo de empresa | Característica organizativa (con un dato del caso) |
 |---|---|---|---|---|
-| A · TecnoTienda | … | … | … | … |
-| B · RedesMancha | … | … | … | … |
-| C · Aplicaciones Centro | … | … | … | … |
+| A · TecnoTienda | Vende Dispositivos en una tienda fisica y por una pagina web y hace pequeñas reparaciones | Vende Y hace pequeñas reparaciones | Tienda de Informatica | La propietaria es la encargada de dirigir la tienda |
+| B · RedesMancha | Instala redes y servidores y mantiene los sistemas informáticos de otras empresas. | Instalación de redes cableadas y wifi, configuración de servidores y mantenimiento. | Redes y sistemas · Soporte y mantenimiento. | Tiene siete técnicos que instalan redes y servidores y dos técnicos de soporte |
+| C · Aplicaciones Centro | Desarrolla aplicaciones informáticas a medida para sus clientes. | Aplicaciones de gestión, mantenimiento, corrección de errores y soporte a usuarios. | Desarrollo de software · Soporte y mantenimiento. | Tiene doce programadores y tres jefes de proyecto que coordinan los trabajos. |
 
 ## Parte B · Organización y funciones
 
 **1. ¿Qué personas de RedesMancha se encargarían de instalar la red de una oficina? ¿Qué hace cada una?**
 
-Respuesta: …
+Respuesta: Los siete técnicos se encargan de instalar el cableado, los routers y los puntos wifi.
 
 **2. Un cliente lleva a TecnoTienda un portátil que no arranca. ¿Quién recoge el equipo y quién lo repara?**
 
-Respuesta: …
+Respuesta: Dos dependientes que atienden el mostrador y un técnico de taller hace las reparaciones
 
 **3. ¿Qué funciones necesita Aplicaciones Centro para desarrollar una aplicación y mantenerla después? Nombra al menos tres y quién las hace.**
 
-Respuesta: …
-
+Respuesta: 
+Jefes de proyecto: hablan con los clientes, deciden cómo debe funcionar la aplicación y coordinan el trabajo.
+Programadores: desarrollan las aplicaciones y corrigen los errores.
+Personal de soporte: atiende las dudas de los usuarios y registra los errores.
+ 
 ## Parte C · Necesidades de los clientes
 
 **4. Una gestoría necesita instalar una red informática y configurar un servidor. ¿A cuál de las tres empresas contratarías? ¿Por qué?**
 
-Respuesta: …
+Respuesta: Contrataría a RedesMancha porque está especializada en instalar redes informáticas, configurar servidores y mantener los sistemas de otras empresas.
 
 **5. Una tienda de ropa necesita una aplicación de gestión a medida. ¿A cuál de las tres empresas contratarías? ¿Por qué?**
 
-Respuesta: …
+Respuesta: Contrataría a Aplicaciones Centro porque se dedica a desarrollar aplicaciones informáticas a medida, adaptadas a las necesidades de cada cliente.
 
 ## Ampliación opcional · Organigrama
 
