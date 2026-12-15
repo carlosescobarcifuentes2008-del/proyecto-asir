@@ -14,8 +14,8 @@ S08 añado al archivo de Readme.md varios apartados como el titulo, proposito y 
 
 | Documento | Contenido |
 |---|---|
-| 01-contexto/empresas.md | Archivo de ejercicio de empresas |
-| necesidades.md | Analisis de tienda creada |
+| [Empresas](01-contexto/empresas.md) | Archivo de ejercicio de empresas |
+| [Necesidades](necesidades.md) | Analisis de tienda creada |
 
 ## Registro de Trabajo
 
