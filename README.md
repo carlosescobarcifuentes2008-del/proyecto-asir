@@ -10,3 +10,14 @@ En este repositorio vamos a guardar los documentos que vamos a ir realizando en 
 
 S08 añado al archivo de Readme.md varios apartados como el titulo, proposito y casos del proyecto
 
+## Documentacion 
+
+| Documento | Contenido |
+|---|---|
+| 01-contexto/empresas.md | Archivo de ejercicio de empresas |
+| necesidades.md | Analisis de tienda creada |
+
+## Registro de Trabajo
+
+| Sesion | Fecha | Que Hice | Documento |
+|---|---|---|---|
